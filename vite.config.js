@@ -9,9 +9,9 @@ export default defineConfig({
             registerType: 'autoUpdate',
             includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'mask-icon.svg'],
             manifest: {
-                name: 'Jinx Radio',
-                short_name: 'Jinx',
-                description: 'Jinx Radio PWA Streaming',
+                name: 'JinX Radio',
+                short_name: 'JinX',
+                description: 'JinX Radio NO RADIO',
                 theme_color: '#00d1c1',
                 background_color: '#ffffff',
                 display: 'standalone',
